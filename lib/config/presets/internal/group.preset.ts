@@ -848,6 +848,7 @@ const staticGroups = {
           '!symfony/maker-bundle',
           '!symfony/monolog-bundle',
           '!symfony/panther',
+          '!symfony/phpunit-bridge',
           '!symfony/polyfill*',
           '!symfony/proxy-manager-bridge',
           '!symfony/security-guard',
